@@ -16,8 +16,6 @@ SAGA-Net is a reconstruction-based framework for **multimodal industrial anomaly
 
 To prevent dense RGB features from overwhelming sparse 3D cues, UP-SGF extracts high-frequency structural cues using a Laplacian kernel on the geometric prior, and generates an attention mask from the geometric prior via LayerNorm, 1x1 Conv, Sigmoid and bilinear upsampling. The mask safely modulates RGB features via a residual connection, protecting low-frequency nominal textures:
 
-F_en = F_RGB + (F_RGB ⊙ M_attn)
-
 ### 2. Cross-viewpoint Synergistic Attention (CASA)
 
 To solve topological degradation, CASA prevents structural information loss by aggregating local spatial contexts via large-kernel (7x7) depthwise convolutions. It then establishes fine-grained semantic-geometric correspondence through bidirectional cross-attention between 2D appearance and 3D geometry tokens.
