@@ -9,13 +9,6 @@
 
 SAGA-Net is a reconstruction-based framework for **multimodal industrial anomaly detection (MIAD)** that fuses dense visual and geometric representations. It uses a **Unified Dense Geometric Prior (DGP)** to bridge heterogeneous sensors, spectral filtering to prevent modality interference, topology-preserving fusion, and joint residual evaluation to separate sensor noise from genuine defects.
 
-## Motivation
-
-Current MIAD methods face three main challenges:
-
-- **Modality Interference:** Lack of early cross-modal interaction; direct feature concatenation causes spatial mismatch between 2D visual textures and 3D geometry distributions, obscuring important features.
-- **Topology Degradation:** Rigid 1x1 point-to-pixel mappings during deep feature alignment disregard local spatial topologies vital for micro-structural defects.
-- **Sensor Noise Sensitivity:** Simple distance metrics and memory banks cannot distinguish genuine physical defects from sensor noise, causing frequent false alarms on smooth normal backgrounds.
 
 ## Core Components
 
