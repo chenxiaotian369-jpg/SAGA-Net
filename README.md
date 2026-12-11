@@ -3,8 +3,6 @@
 **Authors:** Xiaotian Chen, Hongbo Jiang*, Jingyang Hu, Siyu Chen, Lei Ye
 **Affiliations:** Hunan University, Changsha, China; University of Science and Technology of China, Hefei, China
 
-> *Corresponding author: Hongbo Jiang (hongbojiang2004@hnu.edu.cn)
-
 ## Overview
 
 SAGA-Net is a reconstruction-based framework for **multimodal industrial anomaly detection (MIAD)** that fuses dense visual and geometric representations. It uses a **Unified Dense Geometric Prior (DGP)** to bridge heterogeneous sensors, spectral filtering to prevent modality interference, topology-preserving fusion, and joint residual evaluation to separate sensor noise from genuine defects.
@@ -14,7 +12,7 @@ SAGA-Net is a reconstruction-based framework for **multimodal industrial anomaly
 
 ### 1. Unified Prior & Spatial-Geometric Filtering (UP-SGF)
 
-To prevent dense RGB features from overwhelming sparse 3D cues, UP-SGF extracts high-frequency structural cues using a Laplacian kernel on the geometric prior, and generates an attention mask from the geometric prior via LayerNorm, 1x1 Conv, Sigmoid and bilinear upsampling. The mask safely modulates RGB features via a residual connection, protecting low-frequency nominal textures:
+To prevent dense RGB features from overwhelming sparse 3D cues, UP-SGF extracts high-frequency structural cues using a Laplacian kernel on the geometric prior, and generates an attention mask from the geometric prior via LayerNorm, 1x1 Conv, Sigmoid and bilinear upsampling. The mask safely modulates RGB features via a residual connection, protecting low-frequency nominal textures.
 
 ### 2. Cross-viewpoint Synergistic Attention (CASA)
 
