@@ -58,8 +58,10 @@ The official implementation will be released soon. Stay tuned!
 
 ## Citation
 
-If you find this work useful, please cite our paper.
-- @inproceedings{chen2026saga,
+If you find this work useful, please consider citing our paper:
+
+```bibtex
+@inproceedings{chen2026saga,
   title={SAGA-Net: Structure-Aware Geometry-Appearance Network for Multimodal Industrial Anomaly Detection},
   author={Chen, Xiaotian and Jiang, Hongbo and Hu, Jingyang and Chen, Siyu and Ye, Lei},
   booktitle={Proceedings of the 34th ACM International Conference on Multimedia},
