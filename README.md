@@ -1,8 +1,5 @@
 # SAGA-Net: Structure-Aware Geometry-Appearance Network for Multimodal Industrial Anomaly Detection
 
-**Authors:** Xiaotian Chen, Hongbo Jiang*, Jingyang Hu, Siyu Chen, Lei Ye
-**Affiliations:** Hunan University, Changsha, China; University of Science and Technology of China, Hefei, China
-
 ## Overview
 
 SAGA-Net is a reconstruction-based framework for **multimodal industrial anomaly detection (MIAD)** that fuses dense visual and geometric representations. It uses a **Unified Dense Geometric Prior (DGP)** to bridge heterogeneous sensors, spectral filtering to prevent modality interference, topology-preserving fusion, and joint residual evaluation to separate sensor noise from genuine defects.
